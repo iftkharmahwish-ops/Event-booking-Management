@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EventSphere | Online Event Booking</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="container nav-shell">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">E</span>
+        <span>
+          <strong>EventSphere</strong>
+          <small>Book. Manage. Grow.</small>
+        </span>
+      </a>
+      <nav class="main-nav">
+        <a href="#discover">Events</a>
+        <a href="#features">Features</a>
+        <a href="organizer-dashboard.html">Organizer</a>
+        <a href="admin-dashboard.html">Admin</a>
+        <a href="auth.html" class="btn btn-outline">Log In</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Online event booking and management</span>
+          <h1>Launch standout events and let attendees book in minutes.</h1>
+          <p>
+            Explore upcoming conferences, workshops, concerts, and networking sessions.
+            Organizers get live booking insights, and admins stay in control of the full platform.
+          </p>
+          <div class="hero-actions">
+            <a href="#discover" class="btn btn-primary">Browse Events</a>
+            <a href="organizer-dashboard.html" class="btn btn-secondary">Open Organizer Dashboard</a>
+          </div>
+          <div class="hero-stats">
+            <article>
+              <strong>48+</strong>
+              <span>Live events this month</span>
+            </article>
+            <article>
+              <strong>12k</strong>
+              <span>Bookings processed</span>
+            </article>
+            <article>
+              <strong>96%</strong>
+              <span>Ticket confirmation rate</span>
+            </article>
+          </div>
+        </div>
+        <div class="hero-panel">
+          <div class="glass-card booking-preview">
+            <div class="card-topline">
+              <span>Featured Event</span>
+              <span class="status-chip">Hot Pick</span>
+            </div>
+            <h2>Future of Product Design Summit</h2>
+            <p>April 28, 2026 • 7:00 PM • Virtual + Bengaluru Hub</p>
+            <ul class="feature-list compact">
+              <li>Instant booking confirmation</li>
+              <li>Digital ticket generation</li>
+              <li>Role-based dashboards</li>
+            </ul>
+            <div class="price-row">
+              <div>
+                <small>Starting from</small>
+                <strong>$49</strong>
+              </div>
+              <a href="event-details.html" class="btn btn-primary">View Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="discover">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Discover events</span>
+            <h2>Upcoming events tailored for different audiences</h2>
+          </div>
+          <div class="toolbar">
+            <input id="event-search" class="search-input" type="search" placeholder="Search by name, category or city">
+            <select id="category-filter" class="select-input">
+              <option value="all">All categories</option>
+              <option value="Technology">Technology</option>
+              <option value="Business">Business</option>
+              <option value="Music">Music</option>
+              <option value="Education">Education</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="event-grid" id="event-grid"></div>
+      </div>
+    </section>
+
+    <section class="section muted-section" id="features">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">Platform features</span>
+            <h2>Everything needed for attendees, organizers, and admins</h2>
+          </div>
+        </div>
+        <div class="feature-grid">
+          <article class="info-card">
+            <h3>Attendee portal</h3>
+            <p>Register, log in, browse events, secure seats, and download digital tickets with booking references.</p>
+          </article>
+          <article class="info-card">
+            <h3>Organizer dashboard</h3>
+            <p>Create and edit events, track registrations, monitor revenue, and review attendee trends from one place.</p>
+          </article>
+          <article class="info-card">
+            <h3>Admin controls</h3>
+            <p>Manage users, approve or disable events, view platform activity, and keep operations running smoothly.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-section">
+      <div class="container cta-panel">
+        <div>
+          <span class="eyebrow">Start with the frontend</span>
+          <h2>Ready for backend integration with Node.js, Django, or PHP</h2>
+          <p>
+            This frontend is structured so you can connect forms, dashboards, and booking actions
+            to your preferred backend stack later.
+          </p>
+        </div>
+        <a href="auth.html" class="btn btn-primary">Create Account</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <p>EventSphere frontend prototype for online event booking and management.</p>
+      <div class="footer-links">
+        <a href="auth.html">Auth</a>
+        <a href="organizer-dashboard.html">Organizer</a>
+        <a href="admin-dashboard.html">Admin</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

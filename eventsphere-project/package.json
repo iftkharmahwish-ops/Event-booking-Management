@@ -1,0 +1,12 @@
+{
+  "name": "eventsphere-booking-system",
+  "version": "1.0.0",
+  "description": "Online event booking and management system with frontend and Node.js backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.17.0"
+  }
+}

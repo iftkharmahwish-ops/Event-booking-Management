@@ -1,0 +1,122 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Aarav Mehta",
+      "email": "aarav@example.com",
+      "passwordHash": "d3ad9315b7be5dd53b31a273b3b3aba5defe700808305aa16a3062b76658a791",
+      "role": "Attendee",
+      "status": "Active",
+      "createdAt": "2026-04-19T07:30:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Sara Khan",
+      "email": "sara@example.com",
+      "passwordHash": "d3ad9315b7be5dd53b31a273b3b3aba5defe700808305aa16a3062b76658a791",
+      "role": "Organizer",
+      "status": "Active",
+      "createdAt": "2026-04-19T07:32:00.000Z"
+    },
+    {
+      "id": 3,
+      "name": "Nina Joseph",
+      "email": "nina@example.com",
+      "passwordHash": "d3ad9315b7be5dd53b31a273b3b3aba5defe700808305aa16a3062b76658a791",
+      "role": "Admin",
+      "status": "Active",
+      "createdAt": "2026-04-19T07:34:00.000Z"
+    },
+    {
+      "id": 4,
+      "name": "Rohit Das",
+      "email": "rohit@example.com",
+      "passwordHash": "d3ad9315b7be5dd53b31a273b3b3aba5defe700808305aa16a3062b76658a791",
+      "role": "Attendee",
+      "status": "Blocked",
+      "createdAt": "2026-04-19T07:36:00.000Z"
+    }
+  ],
+  "events": [
+    {
+      "id": 1,
+      "title": "Future of Product Design Summit",
+      "category": "Technology",
+      "date": "2026-04-28",
+      "time": "19:00",
+      "venue": "Virtual + Bengaluru Hub",
+      "price": 49,
+      "bookings": 320,
+      "status": "Approved",
+      "description": "A hybrid summit exploring product strategy, UX systems, and AI-assisted workflows.",
+      "createdBy": 2,
+      "createdAt": "2026-04-19T08:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "Startup Growth Playbook Live",
+      "category": "Business",
+      "date": "2026-05-03",
+      "time": "16:30",
+      "venue": "Mumbai Convention Center",
+      "price": 65,
+      "bookings": 180,
+      "status": "Approved",
+      "description": "Founder sessions, growth case studies, and networking for early-stage teams.",
+      "createdBy": 2,
+      "createdAt": "2026-04-19T08:05:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "City Beats Music Night",
+      "category": "Music",
+      "date": "2026-05-11",
+      "time": "20:00",
+      "venue": "Delhi Open Arena",
+      "price": 35,
+      "bookings": 540,
+      "status": "Approved",
+      "description": "A high-energy music event featuring indie artists, live visuals, and food stalls.",
+      "createdBy": 2,
+      "createdAt": "2026-04-19T08:10:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Career Accelerator Workshop",
+      "category": "Education",
+      "date": "2026-05-18",
+      "time": "11:00",
+      "venue": "Online Webinar",
+      "price": 20,
+      "bookings": 260,
+      "status": "Draft",
+      "description": "Interactive sessions on resumes, interviewing, and personal branding.",
+      "createdBy": 2,
+      "createdAt": "2026-04-19T08:12:00.000Z"
+    }
+  ],
+  "bookings": [
+    {
+      "id": 1,
+      "eventId": 1,
+      "attendeeName": "Aarav Mehta",
+      "attendeeEmail": "aarav@example.com",
+      "ticketType": "Standard",
+      "quantity": 2,
+      "reference": "EV-1-100321",
+      "status": "Confirmed",
+      "createdAt": "2026-04-19T08:30:00.000Z"
+    },
+    {
+      "id": 2,
+      "eventId": 2,
+      "attendeeName": "Ritika Paul",
+      "attendeeEmail": "ritika@example.com",
+      "ticketType": "VIP",
+      "quantity": 1,
+      "reference": "EV-2-100322",
+      "status": "Confirmed",
+      "createdAt": "2026-04-19T08:35:00.000Z"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EventSphere | Admin Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="admin">
+  <header class="site-header compact-header">
+    <div class="container nav-shell">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">E</span>
+        <span>
+          <strong>EventSphere</strong>
+          <small>Admin Dashboard</small>
+        </span>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="organizer-dashboard.html">Organizer</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="dashboard-shell">
+    <div class="container">
+      <section class="dashboard-top">
+        <div>
+          <span class="eyebrow">Admin controls</span>
+          <h1>Manage users and events across the platform</h1>
+          <p>Review user roles, moderate event availability, and keep platform operations healthy.</p>
+        </div>
+        <div class="stats-grid compact-stats">
+          <article class="stat-card">
+            <strong id="admin-users-count">0</strong>
+            <span>Total Users</span>
+          </article>
+          <article class="stat-card">
+            <strong id="admin-events-count">0</strong>
+            <span>Active Events</span>
+          </article>
+          <article class="stat-card">
+            <strong id="admin-bookings-count">0</strong>
+            <span>Total Bookings</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="dashboard-grid admin-layout">
+        <article class="panel-card">
+          <div class="panel-head">
+            <h2>Users</h2>
+            <p>Monitor account types and frontend status changes.</p>
+          </div>
+          <div class="table-shell">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Name</th>
+                  <th>Email</th>
+                  <th>Role</th>
+                  <th>Status</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="user-table-body"></tbody>
+            </table>
+          </div>
+        </article>
+
+        <article class="panel-card">
+          <div class="panel-head">
+            <h2>Events</h2>
+            <p>Approve, disable, or watch performance metrics.</p>
+          </div>
+          <div class="table-shell">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Event</th>
+                  <th>Date</th>
+                  <th>Bookings</th>
+                  <th>Status</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="event-table-body"></tbody>
+            </table>
+          </div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/admin.js"></script>
+</body>
+</html>

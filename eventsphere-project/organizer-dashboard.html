@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EventSphere | Organizer Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="organizer">
+  <header class="site-header compact-header">
+    <div class="container nav-shell">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">E</span>
+        <span>
+          <strong>EventSphere</strong>
+          <small>Organizer Dashboard</small>
+        </span>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="admin-dashboard.html">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="dashboard-shell">
+    <div class="container">
+      <section class="dashboard-top">
+        <div>
+          <span class="eyebrow">Organizer tools</span>
+          <h1>Create, edit, and track events</h1>
+          <p>Use this dashboard to manage event listings, booking counts, and performance snapshots.</p>
+        </div>
+        <div class="stats-grid compact-stats">
+          <article class="stat-card">
+            <strong id="organizer-events-count">0</strong>
+            <span>Total Events</span>
+          </article>
+          <article class="stat-card">
+            <strong id="organizer-bookings-count">0</strong>
+            <span>Total Bookings</span>
+          </article>
+          <article class="stat-card">
+            <strong id="organizer-revenue-count">$0</strong>
+            <span>Estimated Revenue</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="dashboard-grid">
+        <article class="panel-card">
+          <div class="panel-head">
+            <h2>Create or edit event</h2>
+            <p>Frontend-only form ready to connect with a backend API later.</p>
+          </div>
+          <form class="form-grid" id="organizer-form">
+            <input type="hidden" name="eventId">
+            <label>
+              Event Title
+              <input type="text" name="title" placeholder="Enter event title" required>
+            </label>
+            <label>
+              Category
+              <select name="category" required>
+                <option value="Technology">Technology</option>
+                <option value="Business">Business</option>
+                <option value="Music">Music</option>
+                <option value="Education">Education</option>
+              </select>
+            </label>
+            <label>
+              Date
+              <input type="date" name="date" required>
+            </label>
+            <label>
+              Time
+              <input type="time" name="time" required>
+            </label>
+            <label>
+              Venue
+              <input type="text" name="venue" placeholder="Enter venue or city" required>
+            </label>
+            <label>
+              Price
+              <input type="number" name="price" min="0" step="1" placeholder="Enter price" required>
+            </label>
+            <label class="full-span">
+              Description
+              <textarea name="description" rows="4" placeholder="Describe the event" required></textarea>
+            </label>
+            <div class="button-row">
+              <button class="btn btn-primary" type="submit">Save Event</button>
+              <button class="btn btn-outline" type="button" id="organizer-reset">Clear Form</button>
+            </div>
+          </form>
+          <div class="message-box" id="organizer-message">Manage your event catalog and track updates here.</div>
+        </article>
+
+        <article class="panel-card">
+          <div class="panel-head">
+            <h2>Current event listings</h2>
+            <p>Select an event to edit its details and monitor engagement.</p>
+          </div>
+          <div class="list-stack" id="organizer-event-list"></div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/organizer.js"></script>
+</body>
+</html>

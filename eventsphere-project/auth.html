@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EventSphere | Register & Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="auth">
+  <header class="site-header compact-header">
+    <div class="container nav-shell">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">E</span>
+        <span>
+          <strong>EventSphere</strong>
+          <small>Account Access</small>
+        </span>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="event-details.html">Event Details</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="auth-shell">
+    <section class="auth-card">
+      <div class="auth-intro">
+        <span class="eyebrow">User authentication</span>
+        <h1>Register or sign in to manage your event experience.</h1>
+        <p>Create attendee, organizer, or admin-ready login flows with backend validation later.</p>
+      </div>
+
+      <div class="tabs" id="auth-tabs">
+        <button class="tab active" data-target="register-panel">Register</button>
+        <button class="tab" data-target="login-panel">Log In</button>
+      </div>
+
+      <div id="register-panel" class="tab-panel active">
+        <form class="form-grid" id="register-form">
+          <label>
+            Full Name
+            <input type="text" name="name" placeholder="Enter your full name" required>
+          </label>
+          <label>
+            Email Address
+            <input type="email" name="email" placeholder="Enter your email" required>
+          </label>
+          <label>
+            Password
+            <input type="password" name="password" placeholder="Create a password" required>
+          </label>
+          <label>
+            Select Role
+            <select name="role" required>
+              <option value="Attendee">Attendee</option>
+              <option value="Organizer">Organizer</option>
+              <option value="Admin">Admin</option>
+            </select>
+          </label>
+          <button class="btn btn-primary" type="submit">Create Account</button>
+        </form>
+      </div>
+
+      <div id="login-panel" class="tab-panel">
+        <form class="form-grid" id="login-form">
+          <label>
+            Email Address
+            <input type="email" name="email" placeholder="Enter your email" required>
+          </label>
+          <label>
+            Password
+            <input type="password" name="password" placeholder="Enter your password" required>
+          </label>
+          <label>
+            Login As
+            <select name="role" required>
+              <option value="Attendee">Attendee</option>
+              <option value="Organizer">Organizer</option>
+              <option value="Admin">Admin</option>
+            </select>
+          </label>
+          <button class="btn btn-primary" type="submit">Log In</button>
+        </form>
+      </div>
+
+      <div class="message-box" id="auth-message">Use these forms to simulate frontend-only registration and login.</div>
+    </section>
+  </main>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/auth.js"></script>
+</body>
+</html>

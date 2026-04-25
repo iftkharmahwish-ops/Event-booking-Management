@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EventSphere | Event Details & Booking</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="event">
+  <header class="site-header compact-header">
+    <div class="container nav-shell">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">E</span>
+        <span>
+          <strong>EventSphere</strong>
+          <small>Booking</small>
+        </span>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="auth.html">Login</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container details-grid">
+      <section class="info-card event-summary" id="event-summary"></section>
+
+      <aside class="booking-card">
+        <div>
+          <span class="eyebrow">Book your ticket</span>
+          <h2>Instant confirmation and ticket generation</h2>
+        </div>
+        <form class="form-grid" id="booking-form">
+          <label>
+            Full Name
+            <input type="text" name="name" placeholder="Your full name" required>
+          </label>
+          <label>
+            Email Address
+            <input type="email" name="email" placeholder="name@example.com" required>
+          </label>
+          <label>
+            Ticket Type
+            <select name="ticketType">
+              <option value="Standard">Standard</option>
+              <option value="VIP">VIP</option>
+              <option value="Student">Student</option>
+            </select>
+          </label>
+          <label>
+            Quantity
+            <input type="number" name="quantity" min="1" max="6" value="1" required>
+          </label>
+          <button type="submit" class="btn btn-primary">Confirm Booking</button>
+        </form>
+        <div class="message-box" id="booking-message">Your booking confirmation will appear here.</div>
+        <div class="ticket-card" id="ticket-preview">
+          <span class="eyebrow">Generated ticket</span>
+          <h3>No ticket generated yet</h3>
+          <p>Complete the booking form to create a confirmation preview.</p>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
